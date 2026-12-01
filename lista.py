@@ -187,3 +187,12 @@
 #else:
     #print("número não encontrado!")
     
+Letras =["A","B","C","D","E","F"]
+letra = input("Qual letra?")
+
+if letra in Letras:
+    posicao = Letras.index(letra)
+    print("Posição:",posicao)
+else:
+    print("Não encontrada!")
+    
