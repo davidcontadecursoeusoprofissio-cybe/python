@@ -1,0 +1,60 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Saída: a, b, a, c, a, Letra 'x' encontrada. Execução encerrada.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+valores = [10, 20, 35, 50]
+soma = 0
+for v in valores:
+    soma += v
+    if soma > 50:
+        print(f"Limite ultrapassado ({soma}). Parando.")
+        break
+    print(f"Soma parcial: {soma}")
+# Saída: Soma parcial: 10, Soma parcial: 30, Limite ultrapassado (65). Parando.
+
+
+
+
+
+
+
+
+
+
+
+
+
