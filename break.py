@@ -52,3 +52,36 @@
         #break
     #print("Senha incorreta.")
 # Saída: Senha incorreta., Senha incorreta., Acesso liberado!
+
+#senhas_digitadas = ["123","admin", "python123", "0000"]
+#for tentativa in senhas_digitadas:
+    #if tentativa == "0000":
+     #print("Acesso liberado!")
+     #break
+#print("Senha incorreta.")
+#==============================================================
+
+
+#valores = [10, 20, 35, 50]
+#soma = 0
+#for v in valores:
+    #soma += v
+    #if soma > 50:
+        #print(f"Limite ultrapassado ({soma}). Parando.")
+        #break
+    #print(f"Soma parcial: {soma}")
+# Saída: Soma parcial: 10, Soma parcial: 30, Limite ultrapassado (65). Parando.
+
+
+valores = [10,20,35,50]
+soma = 0
+for v in valores:
+    soma += v
+    if soma > 20:
+        print(f"Soma parcial:( {soma}). parando.")
+        break
+    print(f"Soma parcial: {soma}")
+    #10+20 = 30 +35 =65 passou de 50 , encerrou
+    # numeros da =[]
+    # soma > 50 = 65
+    # soma >20 =30
