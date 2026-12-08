@@ -85,3 +85,4 @@ for v in valores:
     # numeros da =[]
     # soma > 50 = 65
     # soma >20 =30
+    #> maior
