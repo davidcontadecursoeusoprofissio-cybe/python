@@ -24,18 +24,12 @@
 
 
 
-cores = ["Azul", "Verde", "Amarelo"]
-
-cores[1] = "Vermelho"
-
-print(cores)
 
 
 
 
-produtos = ["Mouse", "Teclado", "Monitor", "Notebook"]
 
-print(len(produtos))
+
 
 
 

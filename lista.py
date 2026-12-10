@@ -229,4 +229,20 @@
 #comida = ["feijão","arroz","pinhão"]
 #comida.remove("pinhão")
 #print(comida)
+#=============================================================================
+#cores = ["Azul", "Verde", "Amarelo"]
+
+#cores[1] = "Vermelho"
+
+#print(cores)
+
+#redessociais = ["youtube","instagram","google","mercadolivre"]
+#redessociais[2] = "google é para pesquisa"
+#print(redessociais)
+
+#========================================================
+
+#produtos = ["Mouse", "Teclado", "Monitor", "Notebook"]
+
+#print(len(produtos))
     
