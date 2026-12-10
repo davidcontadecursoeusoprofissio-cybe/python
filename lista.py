@@ -187,12 +187,46 @@
 #else:
     #print("número não encontrado!")
     
-Letras =["A","B","C","D","E","F"]
-letra = input("Qual letra?")
+#Letras =["A","B","C","D","E","F"]
+#letra = input("Qual letra?")
 
-if letra in Letras:
-    posicao = Letras.index(letra)
-    print("Posição:",posicao)
-else:
-    print("Não encontrada!")
+#if letra in Letras:
+    #posicao = Letras.index(letra)
+    #print("Posição:",posicao)
+#else:
+    #print("Não encontrada!")
+    
+#==========================================================
+#1. Listas (list) 
+#frutas = ["Maçã", "Banana", "Uva", "Laranja"]
+
+#print(frutas)
+
+#dinossauros = ["parasauro","espinossauro","triceratops","elasmosaurus","velociraptor"]
+
+#print(dinossauros)
+
+#=========================================================================
+
+#nomes = ["Carlos", "Pedro", "João"]
+
+#nomes.append("Lucas")
+
+#print(nomes)
+
+
+#peixes = ["peixe-palhaço","piraputanga","piapara","tucunaré-fogo"]
+#peixes.append("peixe bolha")
+#print(peixes)
+
+#====================================================================
+#animais = ["Cachorro", "Gato", "Leão", "Tigre"]
+
+#animais.remove("Leão")
+
+#print(animais)
+
+#comida = ["feijão","arroz","pinhão"]
+#comida.remove("pinhão")
+#print(comida)
     
